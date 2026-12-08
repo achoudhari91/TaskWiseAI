@@ -4,7 +4,7 @@
 
 # TaskWise AI — Smart Task Management & Workforce Optimization
 
-**Live Website:** https://achoudhari91.github.io/TaskWise-AI/
+**Live Website:** [https://achoudhari91.github.io/TaskWise-AI/](https://achoudhari91.github.io/TaskWiseAI/)
 
 TaskWise AI is an interactive workforce optimization and smart task management web application. Rather than acting as a passive checklist, it helps managers decide what should be done next and how work can be distributed more efficiently across a team.
 
